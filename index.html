@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prometeon V7</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<img src="assets/abertura.png" class="abertura">
+
+<div class="carousel">
+<button onclick="scrollMain(-1)">‹</button>
+<div class="track" id="mainTrack"></div>
+<button onclick="scrollMain(1)">›</button>
+</div>
+
+<div class="subcarousel">
+<button onclick="scrollSub(-1)">‹</button>
+<div class="track" id="subTrack"></div>
+<button onclick="scrollSub(1)">›</button>
+</div>
+
+<div class="card">
+<h2>Motor Industrial</h2>
+<pre id="output"></pre>
+<button onclick="gerarDia()">Gerar Dia</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
